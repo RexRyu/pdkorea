@@ -1,0 +1,26 @@
+[
+  {
+    "id": "maxiang-peanuts",
+    "title": "마샹\n크런치",
+    "tag": "PDKOREA · NO. 01",
+    "description": "투명 지퍼팩에 담은 20g 파우치 12개.\n고소한 땅콩에 등초의 향긋한 얼얼함을 더했습니다.",
+    "status": "20g × 12개입",
+    "featured": true
+  },
+  {
+    "id": "future-snacks",
+    "title": "새로운 취향의\n스낵",
+    "tag": "NEXT SNACKS",
+    "description": "익숙한 간식에 색다른 풍미를 더한 상품을 준비하고 있습니다.",
+    "status": "상품 준비 중",
+    "featured": false
+  },
+  {
+    "id": "future-pantry",
+    "title": "간편하게 즐기는 식품 아이템",
+    "tag": "PANTRY & MORE",
+    "description": "일상에서 편하게 즐길 수 있는 식품 라인업을 차례로 넓혀갑니다.",
+    "status": "라인업 확장 예정",
+    "featured": false
+  }
+]
